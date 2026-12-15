@@ -1,9 +1,9 @@
 # Nguyễn Gia Phú (ZIAFU)
 
 **AI-Native Systems Builder** · Ho Chi Minh City, Vietnam  
-Designing deterministic software runtimes, headless AI media pipelines, and production web systems.
+Diagnosing real operational pain and shipping dependable web platforms, headless AI media pipelines, and classroom software.
 
-[bmp.ai.vn](https://bmp.ai.vn) · [athenastock.com](https://athenastock.com) · [Email](mailto:nguyengiaphuhcm@gmail.com)
+[bmp.ai.vn](https://bmp.ai.vn/en) · [athenastock.com](https://athenastock.com) · [Email](mailto:nguyengiaphuhcm@gmail.com)
 
 ---
 
@@ -11,31 +11,30 @@ Designing deterministic software runtimes, headless AI media pipelines, and prod
 
 | System | Role & Architecture | Stack |
 |---|---|---|
-| **[BMP Creative Technologies](https://bmp.ai.vn)** | Commercial web & operational software ecosystem ([Hub](https://bmp.ai.vn) · [Tech](https://tech.bmp.ai.vn) · [Visual](https://visual.bmp.ai.vn)). Monorepo architecture with custom WebGL2/GLSL shaders, GSAP motion choreography, and edge deployment. | `Next.js` `TypeScript` `Turborepo` `WebGL2` `GSAP` `Cloudflare Workers` `Supabase` |
-| **[VideoGenEngine](https://github.com/ziafu000/VideoGenEngine)** | Open-source, pure headless multi-model video production backend: Chrome CDP automation (Google Flow `Veo 3.1 - Lite` & `Omni 1.2 Flash`), Blender 3D previz, neural TTS (`VieNeu-TTS`, `F5-TTS`), FFmpeg pipeline, and multi-platform scheduling. | `Node.js` `Chrome CDP` `FFmpeg` `Blender Python` `Python` `TTS` |
-| **[AthenaStock](https://athenastock.com)** | Production Mindful Investing analytics, editorial, and member platform with Postgres Row-Level Security, automated pipelines, and SEO-first rendering. | `Next.js` `React 19` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL` |
-| **[ZiaScan](https://scanner-local.vercel.app/)** & Applied Projects | Document scanning PWA for legal workflows (`OpenCV.js`, perspective rectification, `Supabase`) · **[Jetracer](https://github.com/ziafu000/Jetracer)** autonomous vision on NVIDIA Jetson · **[taiwan-chinese-book1](https://github.com/ziafu000/taiwan-chinese-book1)** Traditional Chinese study web app. | `OpenCV.js` `Python` `PWA` `Apps Script` |
+| **[BMP Creative Technologies](https://bmp.ai.vn/en)** | Student-founded web & operational software studio ([Hub](https://bmp.ai.vn/en) · [Tech](https://tech.bmp.ai.vn/en) · [Visual](https://visual.bmp.ai.vn/en)). Unified monorepo architecture replacing scattered SME workflows with dependable web systems, edge deployment, and contracted B2B deliveries (offline-first Education OS & containerized video automation). | `Next.js` `TypeScript` `PostgreSQL` `Cloudflare Workers` `Docker` |
+| **[VideoGenEngine](https://github.com/ziafu000/VideoGenEngine)** | Open-source headless multi-model video production backend unifying storyboard specs, Chrome CDP orchestration, neural TTS, and FFmpeg assembly (~70% production time reduction across [@zafucreating](https://www.youtube.com/@zafucreating), [@Zafuexplains](https://www.youtube.com/@Zafuexplains), and [ZFStudio](https://www.facebook.com/profile.php?id=61594666632124)). | `Node.js` `Python` `Chrome CDP` `FFmpeg` `Neural TTS` |
+| **[AthenaStock](https://athenastock.com)** | Production investment research, client consultation booking, and reader-engagement platform built for my mother's independent advisory practice with PostgreSQL Row-Level Security separating public research from internal operations. | `Next.js` `React` `TypeScript` `Supabase` `PostgreSQL (RLS)` |
+| **[ZiaScan](https://scanner-local.vercel.app/)** & Applied Projects | Local-first document scanning web app (`OpenCV.js`, `Supabase`) · **[Jetracer](https://github.com/ziafu000/Jetracer)** autonomous vision (OpenCV HSV lane following & YOLO runtime alignment on NVIDIA Jetson) · **[taiwan-chinese-book1](https://github.com/ziafu000/taiwan-chinese-book1)** Traditional Mandarin study web app (*時代華語 1*). | `OpenCV` `Python` `PWA` `Supabase` |
 
 ---
 
 ### Engineering Approach
 
-- **AI-Native Systems Building:** Designing product architecture, writing structured specs, orchestrating multi-agent coding workflows, reading and auditing generated code/PRs, and enforcing automated QA & deployment gates.
-- **Deterministic Wrappers Around AI:** Treating LLMs and generative models as probabilistic components inside strictly verified, testable software pipelines.
-- **End-to-End Ownership:** From product framing, visual QA, and database/security review to CI verification and production operations.
+- **Problem-First Architecture:** Start from real operational bottlenecks, write structured system specs, direct AI-assisted implementation, and verify production behavior through code review and automated QA gates.
+- **Deterministic Wrappers Around AI:** Treat generative models as probabilistic components inside strictly verified, repeatable software pipelines.
+- **End-to-End Ownership:** From workflow design and database access boundaries to live debugging and deployment operations.
 
 ---
 
 ### Recognition & Background
 
-- **2nd Prize** — Ho Chi Minh City Science & Engineering Fair (KHKT TP.HCM)
-- **Certificate of Completion** — Samsung Innovation Campus (Artificial Intelligence)
+- **Second Prize (Behavioral & Social Sciences)** — Ho Chi Minh City Secondary Student Science & Engineering Fair (Sole Technical Lead, *Harmony Loop* 28-day social jetlag study)
+- **Artificial Intelligence Course Certificate (2024–2025)** — Samsung Innovation Campus
 - **Bui Thi Xuan High School** (Ho Chi Minh City) · IELTS Academic 7.0
 
 ---
 
-### Working Stack *(Architecture, Code Reading & Review)*
+### Foundations & Working Stack
 
-- **Web & Product:** Next.js, React 19, TypeScript, Tailwind CSS, GSAP, WebGL2
-- **Data & Infrastructure:** PostgreSQL, Supabase (Auth, RLS, Edge Functions), Docker, Cloudflare Workers & R2, Vercel, GitHub Actions
-- **AI, Media & Edge:** Multi-agent coding workflows, Chrome DevTools Protocol (CDP), FFmpeg, OpenCV, Blender Python, NVIDIA Jetson
+- **Studied Foundations:** HTML, CSS, JavaScript, PHP *(with introductory Python exposure)*
+- **Architecture, Review & AI-Assisted Delivery:** Next.js, React, TypeScript, Node.js, Python, SQL / PostgreSQL (Supabase, RLS), Docker, Cloudflare Workers, Chrome DevTools Protocol (CDP), OpenCV, FFmpeg
